@@ -1,0 +1,11 @@
+<svg width="240" height="50" viewBox="0 0 240 50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bağlantılar">
+  <defs>
+    <linearGradient id="bk-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D7A72"/>
+      <stop offset="52%" stop-color="#3B4FCC"/>
+      <stop offset="100%" stop-color="#E8974E"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="240" height="50" rx="25" ry="25" fill="url(#bk-gradient)"/>
+  <text x="120" y="32" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Bağlantılar</text>
+</svg>

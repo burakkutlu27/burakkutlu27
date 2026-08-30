@@ -1,21 +1,90 @@
-# About Me:
-Hi, I’m Burak Kutlu<br> I’m a Frontend Developer<br> Currently working in a software agency (SOLVIBA)<br>
+<p align="center">
+  <img src="assets/hero-banner.svg" alt="Burak Kutlu — Frontend Development, Graphic Design, Network Security" width="100%">
+</p>
 
+<br>
 
-## Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/brkktl) 
+<img src="assets/pill-hakkimda.svg" alt="Hakkımda">
 
-# Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=burakkutlu27&theme=one_dark_pro&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=burakkutlu27&theme=one_dark_pro&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=burakkutlu27&theme=one_dark_pro&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+İstanbul Gelişim Üniversitesi'nde Bilgisayar Mühendisliği, İstanbul Üniversitesi'nde Grafik Tasarım okudum. Şu an **Solviba**'da (web geliştirme ajansı) Frontend Web Developer olarak çalışıyorum — TypeScript, Tailwind CSS ve React/Next.js ile responsive, SEO uyumlu uygulamalar geliştiriyorum, Figma tasarımlarını üretime hazır bileşenlere dönüştürüyorum. Bunun yanında ağ güvenliği ve altyapısı üzerine de pratik deneyimim var. Amacım tek bir alanla sınırlı kalmadan, mühendislik ve tasarımın kesiştiği noktada üretmeye devam etmek.
 
-### Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<br>
 
-### Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=burakkutlu27&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+<img src="assets/pill-teknolojiler.svg" alt="Teknolojiler ve Araçlar">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/-React-000000?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![HTML5](https://img.shields.io/badge/-HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/-CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
+
+**Backend & Veri**
+
+![Python](https://img.shields.io/badge/-Python-000000?style=for-the-badge&logo=python&logoColor=3776AB)
+![Supabase](https://img.shields.io/badge/-Supabase-000000?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![FastAPI](https://img.shields.io/badge/-FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=009688)
+![SQL](https://img.shields.io/badge/-SQL-000000?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+
+**Sistem Programlama & Diğer Diller**
+
+![C](https://img.shields.io/badge/-C-000000?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/-C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![C#](https://img.shields.io/badge/-C%23-000000?style=for-the-badge&logo=csharp&logoColor=239120)
+
+**Oyun Geliştirme** — *Paper Pigeon Games stajı*
+
+![Unity](https://img.shields.io/badge/-Unity-000000?style=for-the-badge&logo=unity&logoColor=FFFFFF)
+![Blender](https://img.shields.io/badge/-Blender-000000?style=for-the-badge&logo=blender&logoColor=E87D0D)
+
+**Siber Güvenlik & Ağ** — *ISKI stajı*
+
+![Kali Linux](https://img.shields.io/badge/-Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=557C94)
+![Linux](https://img.shields.io/badge/-Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624)
+
+**Tasarım & Araçlar**
+
+![Figma](https://img.shields.io/badge/-Figma-000000?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Git](https://img.shields.io/badge/-Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Vite](https://img.shields.io/badge/-Vite-000000?style=for-the-badge&logo=vite&logoColor=646CFF)
+![Canva](https://img.shields.io/badge/-Canva-000000?style=for-the-badge&logo=canva&logoColor=00C4CC)
+
+<br>
+
+<img src="assets/pill-projelerim.svg" alt="Projelerim">
+
+Hepsi kendi vaktimde, sıfırdan tasarlayıp yazdığım projeler:
+
+| Proje | Ne yapıyor | |
+|---|---|---|
+| **KimBu** | Gerçek zamanlı, çok oyunculu tahmin oyunu — server-authoritative oyun motoru, optimistic locking ile race condition koruması | [demo](https://whodat.burakkutlu.com) · repo *(linkini ekle)* |
+| **CSS2Image** | CSS gradyan kodunu 8K'ya kadar gerçek bir PNG/JPG dosyasına çeviren, tamamen tarayıcıda çalışan araç | [demo](https://css2img.burakkutlu.com/) · [repo](https://github.com/burakkutlu27/css2img) |
+| **LinuxOmnibus** | Türkçe, build'siz, 35 bölümlük, 9 kariyer track'li Linux müfredatı SPA'sı | [demo](https://burakkutlu27.github.io/LinuxOmnibus/) · [repo](https://github.com/burakkutlu27/LinuxOmnibus) |
+| **NegaToPos** | Negatif film taramalarını tarayıcıda pozitife çeviren Canvas + Web Worker aracı | [demo](https://burakkutlu27.github.io/NegaToPos/) · [repo](https://github.com/burakkutlu27/NegaToPos) |
+| **PixVault** | Çok kaynaklı (Unsplash/Bing/Pexels) görsel toplama ve curation vault'u — FastAPI + React/Vite | [repo](https://github.com/burakkutlu27/PixVault) |
+| **LeRename** | Fatura/makbuz klasörlerini düzenleyen, dry-run ve undo günlüğü destekli toplu yeniden adlandırma aracı (CLI + Tkinter GUI) | [repo](https://github.com/burakkutlu27/LeRename) |
+
+Detaylı teknik yazılar için: [burakkutlu.com](https://www.burakkutlu.com)
+
+<br>
+
+<img src="assets/pill-ugrasiyorum.svg" alt="Nelerle Uğraşıyorum">
+
+**Aktif Olarak:** Solviba'da TypeScript/Next.js/Supabase ile üretim uygulamaları geliştiriyor, Figma tasarımlarını yüksek sadakatle işlevsel bileşenlere dönüştürüyorum.
+
+**Öğrendiklerim:** ISKI stajında Cisco switch/router yapılandırması, firewall politikaları ve SIEM temelleriyle ağ güvenliği tarafını derinleştirdim. Paper Pigeon Games'te Unity ile mobil oyun geliştirme sürecinde yer aldım.
+
+**Hedeflerim:** Tek bir alanla sınırlı kalmadan; frontend mühendisliği, tasarım ve sistem/ağ tarafındaki bilgimi bir araya getiren projeler üretmeye devam etmek.
+
+**İletişim & İş Birliği:** Frontend projeleri, tasarım-kod işbirlikleri veya bir fikri birlikte hayata geçirmek isterseniz benimle iletişime geçebilirsiniz.
+
+<img src="assets/pill-baglantilar.svg" alt="Bağlantılar">
+
+<p>
+  <a href="https://www.burakkutlu.com"><img alt="Portfolyo" src="https://img.shields.io/badge/portfolyo-burakkutlu.com-000000?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/brkktl/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-brkktl-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2"></a>
+</p>

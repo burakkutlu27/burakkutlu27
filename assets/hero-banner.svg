@@ -1,0 +1,29 @@
+<svg width="900" height="200" viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burak Kutlu — Frontend Development, Graphic Design, Network Security">
+  <defs>
+    <linearGradient id="bk-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D7A72">
+        <animate attributeName="stop-color" values="#0D7A72;#0EA5A5;#0D7A72" dur="12s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="52%" stop-color="#3B4FCC">
+        <animate attributeName="stop-color" values="#3B4FCC;#6D5EF0;#3B4FCC" dur="12s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#E8974E">
+        <animate attributeName="stop-color" values="#E8974E;#F0B86B;#E8974E" dur="12s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="bk-clip">
+      <rect x="0" y="0" width="900" height="200" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bk-clip)">
+    <rect x="0" y="0" width="900" height="200" fill="url(#bk-gradient)"/>
+    <path d="M0,150 C180,110 340,175 520,140 C680,110 780,160 900,120 L900,200 L0,200 Z" fill="#0B0F17" opacity="0.16"/>
+    <path d="M0,165 C220,190 460,150 680,175 C780,187 840,170 900,160 L900,200 L0,200 Z" fill="#FFFFFF" opacity="0.08"/>
+
+    <text x="450" y="92" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="2" fill="#FFFFFF">BURAK KUTLU</text>
+    <text x="450" y="126" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.5" fill="#F1F5F9" opacity="0.92">FRONTEND DEVELOPMENT  •  GRAPHIC DESIGN  •  NETWORK SECURITY</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="199" rx="16" ry="16" fill="none" stroke="#000000" stroke-opacity="0.15" stroke-width="1"/>
+</svg>
