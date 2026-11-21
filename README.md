@@ -61,7 +61,7 @@ Hepsi kendi vaktimde, sıfırdan tasarlayıp yazdığım projeler:
 
 | Proje | Ne yapıyor | |
 |---|---|---|
-| **KimBu** | Gerçek zamanlı, çok oyunculu tahmin oyunu — server-authoritative oyun motoru, optimistic locking ile race condition koruması | [demo](https://whodat.burakkutlu.com) · repo *(linkini ekle)* |
+| **KimBu** | Gerçek zamanlı, çok oyunculu tahmin oyunu — server-authoritative oyun motoru, optimistic locking ile race condition koruması | [demo](https://whodat.burakkutlu.com) · repo private |
 | **CSS2Image** | CSS gradyan kodunu 8K'ya kadar gerçek bir PNG/JPG dosyasına çeviren, tamamen tarayıcıda çalışan araç | [demo](https://css2img.burakkutlu.com/) · [repo](https://github.com/burakkutlu27/css2img) |
 | **LinuxOmnibus** | Türkçe, build'siz, 35 bölümlük, 9 kariyer track'li Linux müfredatı SPA'sı | [demo](https://burakkutlu27.github.io/LinuxOmnibus/) · [repo](https://github.com/burakkutlu27/LinuxOmnibus) |
 | **NegaToPos** | Negatif film taramalarını tarayıcıda pozitife çeviren Canvas + Web Worker aracı | [demo](https://burakkutlu27.github.io/NegaToPos/) · [repo](https://github.com/burakkutlu27/NegaToPos) |
