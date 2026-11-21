@@ -96,10 +96,25 @@ Also comfortable with C/C++, Linux, and networking (FortiGate, Cisco VLAN/trunk,
 
 <img src="assets/pill-now.svg" alt="Right Now">
 
+<<<<<<< HEAD
 - 📱 Getting WhoDat ready for Google Play
 - 🎬 Building BurakBox
 - 🍳 Preparing Night Shift Diner's Steam page
 - 💼 Open to full-time frontend / full-stack roles: Istanbul, hybrid or remote, open to relocation
+=======
+Hepsi kendi vaktimde, sıfırdan tasarlayıp yazdığım projeler:
+
+| Proje | Ne yapıyor | |
+|---|---|---|
+| **KimBu** | Gerçek zamanlı, çok oyunculu tahmin oyunu — server-authoritative oyun motoru, optimistic locking ile race condition koruması | [demo](https://whodat.burakkutlu.com) · repo private |
+| **CSS2Image** | CSS gradyan kodunu 8K'ya kadar gerçek bir PNG/JPG dosyasına çeviren, tamamen tarayıcıda çalışan araç | [demo](https://css2img.burakkutlu.com/) · [repo](https://github.com/burakkutlu27/css2img) |
+| **LinuxOmnibus** | Türkçe, build'siz, 35 bölümlük, 9 kariyer track'li Linux müfredatı SPA'sı | [demo](https://burakkutlu27.github.io/LinuxOmnibus/) · [repo](https://github.com/burakkutlu27/LinuxOmnibus) |
+| **NegaToPos** | Negatif film taramalarını tarayıcıda pozitife çeviren Canvas + Web Worker aracı | [demo](https://burakkutlu27.github.io/NegaToPos/) · [repo](https://github.com/burakkutlu27/NegaToPos) |
+| **PixVault** | Çok kaynaklı (Unsplash/Bing/Pexels) görsel toplama ve curation vault'u — FastAPI + React/Vite | [repo](https://github.com/burakkutlu27/PixVault) |
+| **LeRename** | Fatura/makbuz klasörlerini düzenleyen, dry-run ve undo günlüğü destekli toplu yeniden adlandırma aracı (CLI + Tkinter GUI) | [repo](https://github.com/burakkutlu27/LeRename) |
+
+Detaylı teknik yazılar için: [burakkutlu.com](https://www.burakkutlu.com)
+>>>>>>> 87501ed99e2cbb3fd929164fdc97e4280b039936
 
 <br>
 
