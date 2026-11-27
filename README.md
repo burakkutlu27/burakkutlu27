@@ -28,8 +28,8 @@ A real-time multiplayer "Who Am I?" party game. Players join a room with a 6-dig
 - **HMAC-signed session cookies**, 68 tests with Vitest
 - 4 game modes, a 7,450+ name pool, bot opponents
 
-**Status:** live on the web · Android version coming to Google Play
-[▶ Play now](https://whodat.burakkutlu.com) · repo private
+**Status:** live on the web and Google Play · repo private
+[▶ Play on the web](https://whodat.burakkutlu.com) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.burakkutlu.kimbu)
 
 ### 🎬 BurakBox
 ![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql)
@@ -70,7 +70,7 @@ Smaller tools, mostly zero-dependency and running entirely in the browser:
 ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
 ![HTML5](https://img.shields.io/badge/-HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/-CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
+![CSS3](https://img.shields.io/badge/-CSS3-000000?style=for-the-badge&logo=css&logoColor=1572B6)
 
 **Backend & Data**
 ![Supabase](https://img.shields.io/badge/-Supabase-000000?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
@@ -96,25 +96,10 @@ Also comfortable with C/C++, Linux, and networking (FortiGate, Cisco VLAN/trunk,
 
 <img src="assets/pill-now.svg" alt="Right Now">
 
-<<<<<<< HEAD
-- 📱 Getting WhoDat ready for Google Play
+- 📱 Growing WhoDat on Google Play
 - 🎬 Building BurakBox
 - 🍳 Preparing Night Shift Diner's Steam page
 - 💼 Open to full-time frontend / full-stack roles: Istanbul, hybrid or remote, open to relocation
-=======
-Hepsi kendi vaktimde, sıfırdan tasarlayıp yazdığım projeler:
-
-| Proje | Ne yapıyor | |
-|---|---|---|
-| **KimBu** | Gerçek zamanlı, çok oyunculu tahmin oyunu — server-authoritative oyun motoru, optimistic locking ile race condition koruması | [demo](https://whodat.burakkutlu.com) · repo private |
-| **CSS2Image** | CSS gradyan kodunu 8K'ya kadar gerçek bir PNG/JPG dosyasına çeviren, tamamen tarayıcıda çalışan araç | [demo](https://css2img.burakkutlu.com/) · [repo](https://github.com/burakkutlu27/css2img) |
-| **LinuxOmnibus** | Türkçe, build'siz, 35 bölümlük, 9 kariyer track'li Linux müfredatı SPA'sı | [demo](https://burakkutlu27.github.io/LinuxOmnibus/) · [repo](https://github.com/burakkutlu27/LinuxOmnibus) |
-| **NegaToPos** | Negatif film taramalarını tarayıcıda pozitife çeviren Canvas + Web Worker aracı | [demo](https://burakkutlu27.github.io/NegaToPos/) · [repo](https://github.com/burakkutlu27/NegaToPos) |
-| **PixVault** | Çok kaynaklı (Unsplash/Bing/Pexels) görsel toplama ve curation vault'u — FastAPI + React/Vite | [repo](https://github.com/burakkutlu27/PixVault) |
-| **LeRename** | Fatura/makbuz klasörlerini düzenleyen, dry-run ve undo günlüğü destekli toplu yeniden adlandırma aracı (CLI + Tkinter GUI) | [repo](https://github.com/burakkutlu27/LeRename) |
-
-Detaylı teknik yazılar için: [burakkutlu.com](https://www.burakkutlu.com)
->>>>>>> 87501ed99e2cbb3fd929164fdc97e4280b039936
 
 <br>
 
@@ -137,7 +122,7 @@ Detaylı teknik yazılar için: [burakkutlu.com](https://www.burakkutlu.com)
 Üniversite boyunca **Solviba** web geliştirme ajansında yarı zamanlı çalıştım; React/Next.js, TypeScript ve Supabase ile müşteri projeleri geliştirdim. İstanbul Üniversitesi'ndeki Grafik Tasarım eğitimim sayesinde bir Figma dosyasını detaylarını kaybetmeden üretime taşıyabiliyorum.
 
 **Öne çıkan projeler:**
-- **WhoDat (KimBu):** Gerçek zamanlı, çok oyunculu "Ben Kimim?" oyunu. Sunucu yetkili motor, optimistic locking, HMAC imzalı oturumlar, 68 test. Webde yayında, Android sürümü Google Play'e geliyor. [Oyna](https://whodat.burakkutlu.com)
+- **WhoDat (KimBu):** Gerçek zamanlı, çok oyunculu "Ben Kimim?" oyunu. Sunucu yetkili motor, optimistic locking, HMAC imzalı oturumlar, 68 test. Webde ve Google Play'de yayında. [Webde oyna](https://whodat.burakkutlu.com) · [Google Play](https://play.google.com/store/apps/details?id=com.burakkutlu.kimbu)
 - **BurakBox:** Letterboxd geçmişini kanonik film listeleriyle karşılaştıran film, dizi ve kitap takip platformu. Geliştiriliyor.
 - **Night Shift Diner:** 3 kişilik bağımsız ekiple Unity'de geliştirdiğimiz birinci şahıs korku oyunu. Steam sayfası yolda.
 
